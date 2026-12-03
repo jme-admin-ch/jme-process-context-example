@@ -85,7 +85,7 @@ work: it covers docker compose infrastructure, the process context service and t
 ### How it works
 
 The test uses Spring Boot Docker Compose support to automatically start and stop the Docker infrastructure
-(PostgreSQL, two Kafka clusters with schema registries, and MinIO) before and after the test run. It then starts
+(PostgreSQL, two Kafka clusters with schema registries, and RustFS) before and after the test run. It then starts
 the three Spring Boot services (auth, PCS, app service) as Maven subprocesses via `mvnw spring-boot:run` and
 polls their health endpoints until they are ready.
 
@@ -119,7 +119,7 @@ This will:
 3. Run the integration tests.
 4. Stop all services and containers.
 
-Ensure Docker is running and ports 5432, 8080–8082, 9000, 10000–13000 are available.
+Ensure Docker is running and ports 5432, 8080–8082, 9000, 9001, 10000–13000 are available.
 
 ### Running on CI
 

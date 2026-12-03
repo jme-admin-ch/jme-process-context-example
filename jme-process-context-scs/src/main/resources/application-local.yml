@@ -32,8 +32,8 @@ jeap:
       snapshot-bucket: jme-processcontext-obs
       connection:
         accessUrl: http://localhost:9000
-        accessKey: local
-        secretKey: localsecret
+        accessKey: rustfsadmin
+        secretKey: rustfsadmin
     template:
       migration:
         lock-at-least: PT30S

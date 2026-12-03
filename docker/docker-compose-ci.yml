@@ -25,7 +25,7 @@ services:
   cluster2-schema-registry:
     ports: !reset [ ]
 
-  minio:
+  rustfs:
     ports: !reset [ ]
 
 networks:
