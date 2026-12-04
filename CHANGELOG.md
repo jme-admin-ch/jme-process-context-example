@@ -14,6 +14,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **ch.admin.bit.jeap:jeap-process-context-scs**: 28.31.0 → 29.0.0 (major)
 - **ch.admin.bit.jeap:jeap-process-context-plugin-api**: 28.31.0 → 29.0.0 (major)
 - **ch.admin.bit.jeap:jeap-oauth-mock-server**: 11.24.0 → 12.0.0 (major)
+- **io.rest-assured:json-path-gpath**: added as test dependency, REST Assured 7 no longer brings a JSON path engine with `rest-assured`
 
 ## [23.50.1] - 2026-12-03
 
