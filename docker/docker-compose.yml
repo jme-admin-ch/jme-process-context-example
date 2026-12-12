@@ -158,7 +158,7 @@ services:
       start_period: 10s
 
   rustfs_init:
-    image: amazon/aws-cli:2.43.6
+    image: amazon/aws-cli:2.43.7
     depends_on:
       rustfs:
         condition: service_healthy
