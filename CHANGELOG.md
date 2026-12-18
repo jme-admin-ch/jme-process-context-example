@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [28.1.0] - 2026-12-18
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 43.1.0 → 43.3.0 (minor)
+- **ch.admin.bit.jeap:jeap-process-context-message**: 30.1.0 → 30.1.1 (patch)
+- **ch.admin.bit.jeap:jeap-process-context-domain**: 30.1.0 → 30.1.1 (patch)
+- **ch.admin.bit.jeap:jeap-process-context-scs**: 30.1.0 → 30.1.1 (patch)
+- **ch.admin.bit.jeap:jeap-process-context-plugin-api**: 30.1.0 → 30.1.1 (patch)
+- **ch.admin.bit.jeap.jme:jme-spring-boot-integration-test**: 12.1.0 → 12.1.1 (patch)
+
 ## [28.0.0] - 2026-12-17
 
 ### Dependencies
